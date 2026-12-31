@@ -37,4 +37,4 @@ HTML, CSS, vanilla JavaScript, SVG icons, Canvas and Google Fonts.
 
 ## Project status
 
-Static front-end concept. Some portfolio, price-list and social links are placeholders; business claims, contact details and optional media should be checked before production deployment. No backend, AI functionality or automated tests are implemented. An explicit open-source license is not currently provided.
+Static front-end concept. Some portfolio, price-list and social links are placeholders; business claims, contact details and optional media should be checked before production deployment. The public branch does not include the referenced background video and poster files; the CSS/Canvas background can be used without them. No backend, AI functionality or automated tests are implemented. An explicit open-source license is not currently provided.
